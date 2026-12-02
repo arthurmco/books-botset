@@ -1,0 +1,10 @@
+Hello!
+
+This is the server that I use to manage the tooling who generate media
+and random trivia to post about my books
+
+have fun
+
+- arthurmco
+
+
